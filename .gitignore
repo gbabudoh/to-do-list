@@ -4,8 +4,8 @@ node_modules/
 *.db-wal
 .DS_Store
 Thumbs.db
-dist/
-out/
+/dist/
+/out/
 public/dist/win-unpacked/
 public/dist/builder-debug.yml
 public/dist/builder-effective-config.yaml
