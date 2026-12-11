@@ -1,11 +1,14 @@
 {
   "name": "egobas-task-manager",
-  "version": "1.0.0",
-  "description": "Egobas Task Manager - a simple desktop to-do list app with project timelines",
-  "main": "main.js",
+  "version": "2.0.0",
+  "description": "Egobas Task Manager - an offline-first desktop task manager with a Kanban board, project list and timeline views",
+  "main": "main/main.js",
   "scripts": {
     "start": "electron .",
     "dev": "electron . --dev",
+    "smoke": "electron . --smoke",
+    "selftest": "electron . --selftest",
+    "verify": "electron . --verify",
     "dist": "electron-builder"
   },
   "author": "",

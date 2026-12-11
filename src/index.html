@@ -7,7 +7,10 @@
       content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self';"
     />
     <title>Egobas Task Manager</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/board.css" />
+    <link rel="stylesheet" href="styles/list.css" />
+    <link rel="stylesheet" href="styles/timeline.css" />
   </head>
   <body>
     <!-- Header -->
@@ -18,7 +21,8 @@
         <span class="app-title">Egobas Task Manager</span>
       </div>
       <div class="view-toggle">
-        <button id="viewTasks" class="view-btn active" data-view="tasks">Tasks</button>
+        <button id="viewBoard" class="view-btn active" data-view="board">Board</button>
+        <button id="viewList" class="view-btn" data-view="list">List</button>
         <button id="viewTimeline" class="view-btn" data-view="timeline">Timeline</button>
       </div>
       <div class="header-stats">
@@ -37,10 +41,10 @@
         <ul id="projectList" class="project-list"></ul>
       </aside>
 
-      <!-- Main content -->
+      <!-- Main content: rendered by src/js/views/* -->
       <main class="content" id="content"></main>
     </div>
 
-    <script src="renderer.js"></script>
+    <script type="module" src="js/app.js"></script>
   </body>
 </html>

@@ -1,0 +1,158 @@
+/* Gantt-style timeline view. */
+
+.timeline-wrap {
+  width: 100%;
+}
+
+.timeline-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.timeline-header-row h2 {
+  font-size: 20px;
+  color: var(--text);
+}
+
+.timeline-legend {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+
+.timeline-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.timeline-grid {
+  position: relative;
+  min-width: 100%;
+}
+
+.timeline-days-row {
+  display: flex;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: var(--bg-elev);
+  z-index: 2;
+}
+
+.timeline-day {
+  flex: 1 0 0;
+  min-width: 42px;
+  text-align: center;
+  padding: 8px 2px;
+  font-size: 11px;
+  color: var(--text-dim);
+  border-right: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.timeline-day.weekend {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.timeline-day.today {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.timeline-row {
+  display: flex;
+  align-items: center;
+  height: 44px;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+}
+
+.timeline-row:last-child {
+  border-bottom: none;
+}
+
+.timeline-row-label {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  z-index: 1;
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+  color: var(--text);
+}
+
+.timeline-bar {
+  position: absolute;
+  top: 9px;
+  height: 26px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  color: #fff;
+  min-width: 30px;
+  box-shadow: var(--shadow);
+}
+
+.timeline-bar.status-active {
+  background: var(--accent);
+}
+.timeline-bar.status-completed {
+  background: var(--green);
+}
+.timeline-bar.status-on-hold {
+  background: var(--orange);
+}
+
+.timeline-bar .bar-progress {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 7px 0 0 7px;
+}
+
+.timeline-today-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--accent);
+  z-index: 3;
+  pointer-events: none;
+}
+
+.timeline-empty {
+  padding: 40px;
+  text-align: center;
+  color: var(--text-dim);
+}
