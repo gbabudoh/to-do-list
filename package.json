@@ -25,7 +25,7 @@
     "appId": "com.egobas.taskmanager",
     "productName": "Egobas Task Manager",
     "directories": {
-      "output": "../egobas-dist"
+      "output": "dist"
     },
     "win": {
       "target": [
